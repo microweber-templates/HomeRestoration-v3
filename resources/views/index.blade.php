@@ -12,7 +12,7 @@
     <header class="site-header">
         <div class="wrap">
             <a class="brand" href="#top">Home Restoration</a>
-            <button class="nav-toggle" type="button" aria-expanded="false">Menu</button>
+            <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
             <nav class="nav" id="site-nav" aria-label="Primary">
                 <a href="#top">Home</a>
                 <a href="#services">Services</a>
@@ -25,7 +25,7 @@
     </header>
 
     <main id="top">
-        <section class="hero" style="background-image:url('{{ template_asset('img/renovation/hero.jpg') }}')">
+        <section class="hero" style="background-image:url('{{ template_asset('img/renovation/depositphotos-358500.webp') }}')">
             <div class="hero-overlay"></div>
             <div class="wrap">
                 <h1>Home renovation services with a 5-year guarantee</h1>
