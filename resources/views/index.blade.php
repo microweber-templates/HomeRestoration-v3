@@ -234,7 +234,7 @@
                         <li><a href="https://linkedin.com/" aria-label="LinkedIn"><i class="mdi mdi-linkedin mdi-40px"></i></a></li>
                     </ul>
                 </div>
-                <iframe class="map" title="Map" src="https://maps.google.com/maps?f=q&amp;hl=en&amp;geocode=&amp;time=&amp;date=&amp;ttype=&amp;q=One+Infinite+Loop%2C+Cupertino%2C+CA+95014%2C+United+States&amp;ie=UTF8&amp;om=1&amp;s=AARTsJpG68j7ib5XkPnE95ZRHLMVsa8OWg&amp;spn=0.011588,0.023174&amp;z=14&amp;style=$maptype=roadmap&amp;output=embed"></iframe>
+                <img class="map" alt="Map of One Infinite Loop, Cupertino" src="{{ template_asset('img/map-cupertino.jpg') }}">
             </div>
         </section>
     </main>
