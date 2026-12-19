@@ -53,37 +53,44 @@ img { max-width: 100%; display: block; }
     padding: 16px 20px;
 }
 .nav-toggle {
+    position: absolute;
+    top: 20px;
+    right: 104px;
     display: inline-flex;
     flex-direction: column;
     justify-content: center;
     gap: 5px;
     width: 25px;
     height: 25px;
-    margin-left: auto;
+    margin: 0;
     padding: 0;
     background: transparent;
     border: 0;
 }
 .nav-toggle span {
     display: block;
+    width: 25px;
     height: 2px;
     background: rgb(255, 255, 255);
 }
 
 .hero {
-    min-height: 88vh;
+    height: 800px;
+    min-height: 800px;
     display: flex;
     align-items: center;
+    justify-content: center;
     color: #fff;
     background: #123 center / cover no-repeat;
     position: relative;
-    padding: 72px 0 80px;
+    padding: 0;
 }
 .hero-overlay { position: absolute; inset: 0; background: rgba(0, 81, 139, 0.63); }
 .hero .wrap { position: relative; width: min(752px, calc(100% - 40px)); max-width: 752px; margin-left: auto; margin-right: auto; }
-.hero h1 { margin: 0 0 12px; font-size: 64px; line-height: 1; font-weight: 400; color: rgb(255, 255, 255); text-align: left; }
-.hero p { font-size: 22px; margin: 0 0 22px; }
-.place { margin-top: 28px; font-size: 18px; }
+.hero h1 { margin: 0 0 48px; font-size: 64px; line-height: 96px; font-weight: 400; color: rgb(255, 255, 255); text-align: left; }
+.hero p.sub { font-size: 24px; line-height: 36px; margin: 0 0 144px; }
+.place { display: flex; align-items: center; gap: 8px; margin: 48px 0 16px; font-size: 24px; line-height: 36px; }
+.place svg { width: 24px; height: 24px; flex: 0 0 24px; display: block; }
 
 .btn {
     display: inline-flex;
@@ -105,31 +112,39 @@ img { max-width: 100%; display: block; }
 .services a.btn.solid {
     color: rgb(255, 255, 255);
     background: rgb(255, 130, 46);
-    border-radius: 4px;
+    border-radius: 10px;
+    width: 216px;
     min-width: 216px;
+    height: 60px;
     min-height: 60px;
-    padding: 12px 22px;
+    padding: 0 22px;
     font-size: 16px;
     font-weight: 400;
+    box-sizing: border-box;
 }
 .hero a.btn:hover,
 .services a.btn.solid:hover { background: rgb(230, 110, 30); }
 
 .services, .why, .phases, .faq { padding: 80px 0; background: #f5f6f8; }
-.services h2, .works h2, .reviews h2, .why h2, .phases h2, .faq h2, .price-band h2 {
+.services h2, .works h2, .reviews h2, .why h2, .phases h2, .faq h2, .price-band h2, .visit h2 {
     margin: 0 0 10px;
     font-size: 36px;
 }
+.services h2 { font-size: 52px; font-weight: 700; line-height: 78px; }
+.works h2 { font-size: 64px; font-weight: 700; line-height: 96px; text-align: center; }
 .lede { color: var(--muted); max-width: 720px; }
-.plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 32px; }
-.plan { background: #fff; border-radius: 16px; padding: 22px; box-shadow: 0 10px 30px rgba(0,40,70,.06); }
-.plan img { width: 100%; height: 160px; object-fit: cover; border-radius: 12px; margin-bottom: 14px; }
-.plan h3 { margin: 0 0 8px; font-size: 22px; }
+.plans { display: grid; grid-template-columns: repeat(3, 341px); gap: 31px; margin-top: 32px; justify-content: center; }
+.plan { background: transparent; border-radius: 0; padding: 0; box-shadow: none; }
+.plan img { width: 341px; height: 247px; max-width: none; object-fit: cover; border-radius: 0; margin-bottom: 14px; }
+.plan h3 { margin: 0 0 8px; font-size: 24px; line-height: 36px; font-weight: 400; }
 .plan p { color: var(--muted); margin: 0; }
 
 .works, .reviews { padding: 80px 0; }
-.gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 28px; }
-.gallery img { width: 100%; height: 180px; object-fit: cover; border-radius: 12px; }
+.works .wrap { width: 100%; max-width: none; }
+.gallery { display: grid; grid-template-columns: 533px 533px; gap: 24px 25px; width: 1091px; margin: 28px 0 0 63px; }
+.gallery img { width: 533px; height: 533px; max-width: none; object-fit: cover; border-radius: 0; }
+.gallery img:nth-child(1), .gallery img:nth-child(2) { height: 800px; }
+.gallery img:nth-child(3), .gallery img:nth-child(4) { height: 362px; }
 
 .review-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 28px; }
 .review { background: #f7f8fa; border-radius: 16px; padding: 18px; }
@@ -165,18 +180,39 @@ img { max-width: 100%; display: block; }
 .faq summary { cursor: pointer; font-weight: 700; }
 .faq p { color: var(--muted); }
 
-.site-footer { background: var(--blue); color: #fff; padding: 36px 0; }
+.visit { background: #fff; padding: 72px 0; }
+.visit-grid { width: min(1170px, calc(100% - 40px)); margin: 0 auto; display: grid; grid-template-columns: 1fr 1.2fr; gap: 36px; align-items: start; }
+.visit a { color: rgb(255, 130, 46); }
+.visit p { margin: 0 0 10px; font-size: 20px; }
+.socials { display: flex; gap: 20px; margin-top: 18px; }
+.socials a { color: rgb(255, 130, 46); display: inline-flex; }
+.socials svg { width: 40px; height: 40px; display: block; }
+.map { width: 100%; height: 420px; border: 0; }
+.site-footer { background: rgb(51, 51, 51); color: #fff; padding: 36px 0; }
 .site-footer .wrap { display: flex; gap: 22px; flex-wrap: wrap; align-items: center; }
+.site-footer a, .site-footer p { color: #fff; }
 .site-footer nav { display: flex; gap: 16px; margin-left: auto; }
-.copy { width: 100%; margin: 8px 0 0; opacity: .85; }
+.copy { width: 100%; margin: 8px 0 0; text-align: left; }
 
 @media (max-width: 980px) {
-    .plans, .review-grid, .reasons, .steps, .price-band .wrap { grid-template-columns: 1fr; }
-    .gallery { grid-template-columns: 1fr 1fr; }
+    .plans, .review-grid, .reasons, .steps, .price-band .wrap, .visit-grid { grid-template-columns: 1fr; }
+    .plans { justify-content: stretch; }
+    .plan img { width: 100%; max-width: 100%; height: 220px; }
+    .gallery { grid-template-columns: 1fr; width: auto; margin-left: 0; }
+    .gallery img, .gallery img:nth-child(1), .gallery img:nth-child(2), .gallery img:nth-child(3), .gallery img:nth-child(4) { width: 100%; max-width: 100%; height: 240px; }
     .site-header,
     .site-header .wrap { height: 73px; min-height: 73px; }
+    .nav-toggle { left: 306px; right: auto; top: 24px; }
+    .nav-toggle span { width: 21px; margin-left: 2px; }
     .nav.open { top: 73px; }
-    .hero h1 { font-size: 36px; }
+    .hero { height: 744px; min-height: 744px; align-items: flex-start; justify-content: flex-start; padding-top: 64px; }
+    .hero .wrap { width: 311px; max-width: 311px; margin: 0 0 0 32px; }
+    .hero h1 { font-size: 32px; line-height: 48px; width: 311px; margin-bottom: 24px; }
+    .hero p.sub { font-size: 18px; line-height: 28px; margin-bottom: 24px; }
+    .place { margin-top: 24px; font-size: 18px; }
+    .services h2 { font-size: 24.71px; line-height: 37px; }
+    .works h2 { font-size: 27.85px; line-height: 42px; }
+    body { overflow-x: clip; }
     .site-footer nav {
         flex: 1 1 100%;
         flex-wrap: wrap;

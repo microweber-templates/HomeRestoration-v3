@@ -6,7 +6,7 @@
     <title>Home Restoration</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
-    <link rel="stylesheet" href="{{ template_asset('css/restoration.css') }}">
+    <link rel="stylesheet" href="{{ template_asset('css/restoration.css') }}?v=2">
 </head>
 <body class="HomeRestoration">
     <header class="site-header">
@@ -28,10 +28,10 @@
         <section class="hero" style="background-image:url('{{ template_asset('img/renovation/depositphotos-358500.webp') }}')">
             <div class="hero-overlay"></div>
             <div class="wrap">
-                <h1>Home renovation services with a 5-year guarantee</h1>
-                <p>We carry out renovations of houses, flats, and offices</p>
+                <h1>Home renovation services<br>with a 5-year guarantee</h1>
+                <p class="sub">We carry out renovations of houses, flats, and offices</p>
                 <a class="btn" href="#contacts">Calculate your project</a>
-                <p class="place">Sofia, Bulgaria</p>
+                <p class="place"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>Sofia, Bulgaria</p>
             </div>
         </section>
 
@@ -42,17 +42,17 @@
                 <div class="plans">
                     <article class="plan">
                         <img src="{{ template_asset('img/renovation/icon-rooms.png') }}" alt="">
-                        <h3>Rooms renovation from 20 €/m²</h3>
+                        <h3>Rooms renovation from<br>20 €/m²</h3>
                         <p>Meet with our cost consultant to estimate the cost of the full works and materials. On the same day, we will decide upon the timescale.</p>
                     </article>
                     <article class="plan">
                         <img src="{{ template_asset('img/renovation/icon-overhaul.png') }}" alt="">
-                        <h3>Complete overhaul from 50 €/m²</h3>
+                        <h3>Complete overhaul from<br>50 €/m²</h3>
                         <p>Free design projects, building materials, and works are included. On the same day, we will arrange the timescale of the working process</p>
                     </article>
                     <article class="plan">
                         <img src="{{ template_asset('img/renovation/icon-design.png') }}" alt="">
-                        <h3>Individual design from 70 €/m²</h3>
+                        <h3>Individual design from<br>70 €/m²</h3>
                         <p>Free consultation with our designers, building materials, and timescales are included. Additionally, you will get a full list of the overhaul works.</p>
                     </article>
                 </div>
@@ -208,8 +208,26 @@
                     <summary>How much does a consultant's work cost ?</summary>
                     <p>This is a free service.</p>
                 </details>
-                <p><a class="btn solid" href="#contacts">Send a Request</a></p>
-                <p>Contact us: +12 345 6789 · {{ 'email@yourwebsite.com' }} · www.yourwebsite.com · California, USA</p>
+            </div>
+        </section>
+
+        <section class="visit" id="visit">
+            <div class="visit-grid">
+                <div>
+                    <h2>Contact us:</h2>
+                    <p>+12 345 6789</p>
+                    <p><a href="mailto:email@yourwebsite.com">{{ 'email@yourwebsite.com' }}</a></p>
+                    <p>www.yourwebsite.com</p>
+                    <p>California, USA</p>
+                    <p>We love to place promotions on our social networks.</p>
+                    <p>To follow them and know about them follow us.</p>
+                    <div class="socials">
+                        <a href="https://facebook.com" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4V10c0-.6.4-1 1-1z"/></svg></a>
+                        <a href="https://twitter.com" aria-label="Twitter"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 7.4c-.6.3-1.2.4-1.9.5.7-.4 1.2-1 1.4-1.8-.6.4-1.3.7-2.1.8A3.2 3.2 0 0 0 12 9.4c0 .3 0 .5.1.7-2.7-.1-5.1-1.4-6.7-3.4-.3.5-.4 1-.4 1.6 0 1.1.6 2.1 1.4 2.7-.5 0-1-.2-1.5-.4 0 1.6 1.1 2.9 2.6 3.2-.3.1-.6.1-.9.1-.2 0-.4 0-.6-.1.4 1.3 1.6 2.2 3 2.3A6.5 6.5 0 0 1 4 17.6 9.1 9.1 0 0 0 9 19c6 0 9.3-5 9.3-9.3v-.4c.6-.5 1.2-1.1 1.7-1.9z"/></svg></a>
+                        <a href="https://linkedin.com" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.5 9H4V20h2.5V9zM5.2 4A1.6 1.6 0 1 0 5.2 7.2 1.6 1.6 0 0 0 5.2 4zM20 20h-2.5v-5.6c0-1.6-.6-2.6-2-2.6-1 0-1.6.7-1.9 1.4-.1.2-.1.6-.1.9V20H11V9h2.4v1.5c.4-.7 1.3-1.8 3.2-1.8 2.3 0 4 1.5 4 4.8V20z"/></svg></a>
+                    </div>
+                </div>
+                <iframe class="map" title="Map" src="https://www.openstreetmap.org/export/embed.html?bbox=-122.18%2C37.41%2C-122.10%2C37.47&amp;layer=mapnik"></iframe>
             </div>
         </section>
     </main>
@@ -218,7 +236,6 @@
         <div class="wrap">
             <a class="brand" href="#top">Home Restoration</a>
             <nav aria-label="Footer">
-                <a href="#top">Home</a>
                 <a href="#services">Services</a>
                 <a href="#portfolio">Portfolio</a>
                 <a href="#reviews">Reviews</a>
