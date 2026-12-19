@@ -5,8 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Home Restoration</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
-    <link rel="stylesheet" href="{{ template_asset('css/restoration.css') }}?v=2">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="/vendor/microweber-packages/frontend-assets-libs/mdi/css/materialdesignicons.min.css">
+    <link rel="stylesheet" href="{{ template_asset('css/restoration.css') }}?v=5">
 </head>
 <body class="HomeRestoration">
     <header class="site-header">
@@ -142,49 +143,55 @@
             </div>
         </section>
 
-        <section class="price-band" id="contacts" style="background-image:url('{{ template_asset('img/renovation/cta.jpg') }}')">
-            <div class="overlay"></div>
+        <section class="price-band" id="contacts">
             <div class="wrap">
-                <div>
-                    <h2>Calculate your project price for free</h2>
-                    <p>Our consultant will get in touch with you to arrange a convenient time for a visit. On the same day, we will arrange the timescale and the cost plan for your project</p>
-                    <div class="contact-lines">
-                        <p>{{ 'info@company.com' }}</p>
-                        <p>6100 Your address here</p>
-                        <p>Palo Alto, CA</p>
+                <h2>Calculate your project price for free</h2>
+                <p class="intro">Our consultant will get in touch with you to arrange a convenient time for a visit. On the same day, we will arrange the timescale and the cost plan for your project</p>
+                <form action="#" method="post" onsubmit="return false">
+                    <div class="pair">
+                        <div class="field">
+                            <label for="quote-name">Name</label>
+                            <input id="quote-name" type="text" name="name" placeholder="Name">
+                        </div>
+                        <div class="field">
+                            <label for="quote-email">Email</label>
+                            <input id="quote-email" type="email" name="email" placeholder="Email">
+                        </div>
                     </div>
-                </div>
-                <form class="card" action="#" method="post" onsubmit="return false">
-                    <div class="fields">
-                        <input type="text" name="name" placeholder="Name">
-                        <input type="email" name="email" placeholder="Email">
-                        <textarea name="message" rows="4" placeholder="Message"></textarea>
-                        <button class="btn solid" type="submit">Send</button>
+                    <div class="field msg">
+                        <label for="quote-message">Message</label>
+                        <textarea id="quote-message" name="message" rows="4" placeholder="Message"></textarea>
                     </div>
+                    <button class="btn solid" type="submit">Send</button>
                 </form>
+                <p class="addr">6100 Your address here<br>Palo Alto, CA</p>
             </div>
         </section>
 
         <section class="phases" id="phases">
             <div class="wrap">
-                <h2>Phases of our works</h2>
-                <div class="steps">
-                    <article>
-                        <h3>Your request</h3>
-                        <p>Leave a request, and our consultant will arrange to visit you and create the works plan.</p>
-                    </article>
-                    <article>
-                        <h3>Сost calculation</h3>
-                        <p>We'll generate a bill and a Job pack and will send it to you for the approval.</p>
-                    </article>
-                    <article>
-                        <h3>Works</h3>
-                        <p>The next day, we are ready to order and deliver all necessary materials and begin the works.</p>
-                    </article>
-                    <article>
-                        <h3>Work approval</h3>
-                        <p>You accept and pay for each stage separately. The whole work process is completed in 4 stages.</p>
-                    </article>
+                <h2 class="phases-title">Phases of our works</h2>
+                <div class="timeline">
+                    <h2 class="timeline__item timeline__item--year"></h2>
+                    <div class="timeline__item">
+                        <h3 class="timeline__title">Your request</h3>
+                        <p class="timeline__description">Leave a request, and our consultant will arrange to visit you and create the works plan.</p>
+                    </div>
+                    <h2 class="timeline__item timeline__item--year"></h2>
+                    <div class="timeline__item">
+                        <h3 class="timeline__title">Сost calculation</h3>
+                        <p class="timeline__description">We'll generate a bill and a Job pack and will send it to you for the approval.</p>
+                    </div>
+                    <h2 class="timeline__item timeline__item--year"></h2>
+                    <div class="timeline__item">
+                        <h3 class="timeline__title">Works</h3>
+                        <p class="timeline__description">The next day, we are ready to order and deliver all necessary materials and begin the works.</p>
+                    </div>
+                    <h2 class="timeline__item timeline__item--year"></h2>
+                    <div class="timeline__item">
+                        <h3 class="timeline__title">Work approval</h3>
+                        <p class="timeline__description">You accept and pay for each stage separately. The whole work process is completed in 4 stages.</p>
+                    </div>
                 </div>
             </div>
         </section>
@@ -221,13 +228,13 @@
                     <p>California, USA</p>
                     <p>We love to place promotions on our social networks.</p>
                     <p>To follow them and know about them follow us.</p>
-                    <div class="socials">
-                        <a href="https://facebook.com" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4V10c0-.6.4-1 1-1z"/></svg></a>
-                        <a href="https://twitter.com" aria-label="Twitter"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 7.4c-.6.3-1.2.4-1.9.5.7-.4 1.2-1 1.4-1.8-.6.4-1.3.7-2.1.8A3.2 3.2 0 0 0 12 9.4c0 .3 0 .5.1.7-2.7-.1-5.1-1.4-6.7-3.4-.3.5-.4 1-.4 1.6 0 1.1.6 2.1 1.4 2.7-.5 0-1-.2-1.5-.4 0 1.6 1.1 2.9 2.6 3.2-.3.1-.6.1-.9.1-.2 0-.4 0-.6-.1.4 1.3 1.6 2.2 3 2.3A6.5 6.5 0 0 1 4 17.6 9.1 9.1 0 0 0 9 19c6 0 9.3-5 9.3-9.3v-.4c.6-.5 1.2-1.1 1.7-1.9z"/></svg></a>
-                        <a href="https://linkedin.com" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.5 9H4V20h2.5V9zM5.2 4A1.6 1.6 0 1 0 5.2 7.2 1.6 1.6 0 0 0 5.2 4zM20 20h-2.5v-5.6c0-1.6-.6-2.6-2-2.6-1 0-1.6.7-1.9 1.4-.1.2-.1.6-.1.9V20H11V9h2.4v1.5c.4-.7 1.3-1.8 3.2-1.8 2.3 0 4 1.5 4 4.8V20z"/></svg></a>
-                    </div>
+                    <ul class="socials">
+                        <li><a href="https://facebook.com/" aria-label="Facebook"><i class="mdi mdi-facebook mdi-40px"></i></a></li>
+                        <li><a href="https://twitter.com/" aria-label="Twitter"><i class="mdi mdi-twitter mdi-40px"></i></a></li>
+                        <li><a href="https://linkedin.com/" aria-label="LinkedIn"><i class="mdi mdi-linkedin mdi-40px"></i></a></li>
+                    </ul>
                 </div>
-                <iframe class="map" title="Map" src="https://www.openstreetmap.org/export/embed.html?bbox=-122.18%2C37.41%2C-122.10%2C37.47&amp;layer=mapnik"></iframe>
+                <iframe class="map" title="Map" src="https://maps.google.com/maps?f=q&amp;hl=en&amp;geocode=&amp;time=&amp;date=&amp;ttype=&amp;q=One+Infinite+Loop%2C+Cupertino%2C+CA+95014%2C+United+States&amp;ie=UTF8&amp;om=1&amp;s=AARTsJpG68j7ib5XkPnE95ZRHLMVsa8OWg&amp;spn=0.011588,0.023174&amp;z=14&amp;style=$maptype=roadmap&amp;output=embed"></iframe>
             </div>
         </section>
     </main>
