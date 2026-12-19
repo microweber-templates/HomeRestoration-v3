@@ -173,7 +173,7 @@ img { max-width: 100%; display: block; }
 .price-band .addr {
     font-family: Jost, "Source Sans 3", sans-serif;
     text-align: center;
-    color: #000;
+    color: #fff;
     max-width: 719px;
     margin-left: auto;
     margin-right: auto;
