@@ -264,6 +264,24 @@ img { max-width: 100%; display: block; }
 .site-footer nav { display: flex; gap: 16px; margin-left: auto; }
 .copy { width: 100%; margin: 8px 0 0; text-align: left; }
 
+@media (max-width: 1279px) {
+    .works .wrap { box-sizing: border-box; padding-left: 24px; padding-right: 24px; }
+    .gallery {
+        width: 100%;
+        margin-left: 0;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .gallery img,
+    .gallery img:nth-child(1),
+    .gallery img:nth-child(2),
+    .gallery img:nth-child(3),
+    .gallery img:nth-child(4) {
+        width: 100%;
+        max-width: 100%;
+    }
+    .plans { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .plan img { width: 100%; max-width: 100%; }
+}
 @media (max-width: 980px) {
     .plans, .review-grid, .reasons, .steps, .visit-grid { grid-template-columns: 1fr; }
     .price-band .pair { grid-template-columns: 1fr; }
