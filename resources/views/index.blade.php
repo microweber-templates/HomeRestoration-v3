@@ -66,14 +66,14 @@
                 <h2>Our works</h2>
                 <p class="lede">See our gallery to check out the works we are most proud of</p>
                 <div class="gallery">
-                    <img src="{{ template_asset('img/renovation/gallery-1.jpg') }}" alt="">
-                    <img src="{{ template_asset('img/renovation/gallery-2.jpg') }}" alt="">
-                    <img src="{{ template_asset('img/renovation/gallery-3.jpg') }}" alt="">
-                    <img src="{{ template_asset('img/renovation/gallery-4.jpg') }}" alt="">
-                    <img src="{{ template_asset('img/renovation/gallery-5.jpg') }}" alt="">
-                    <img src="{{ template_asset('img/renovation/gallery-6.jpg') }}" alt="">
-                    <img src="{{ template_asset('img/renovation/gallery-7.jpg') }}" alt="">
-                    <img src="{{ template_asset('img/renovation/gallery-8.jpg') }}" alt="">
+                    <img src="{{ template_asset('img/renovation/gallery-1.jpg') }}" alt="Completed renovation project">
+                    <img src="{{ template_asset('img/renovation/gallery-2.jpg') }}" alt="Completed renovation project">
+                    <img src="{{ template_asset('img/renovation/gallery-3.jpg') }}" alt="Completed renovation project">
+                    <img src="{{ template_asset('img/renovation/gallery-4.jpg') }}" alt="Completed renovation project">
+                    <img src="{{ template_asset('img/renovation/gallery-5.jpg') }}" alt="Completed renovation project">
+                    <img src="{{ template_asset('img/renovation/gallery-6.jpg') }}" alt="Completed renovation project">
+                    <img src="{{ template_asset('img/renovation/gallery-7.jpg') }}" alt="Completed renovation project">
+                    <img src="{{ template_asset('img/renovation/gallery-8.jpg') }}" alt="Completed renovation project">
                 </div>
             </div>
         </section>
@@ -83,28 +83,28 @@
                 <h2>Reviews</h2>
                 <div class="review-grid">
                     <article class="review">
-                        <img src="{{ template_asset('img/renovation/review-1.jpg') }}" alt="">
+                        <img src="{{ template_asset('img/renovation/review-1.jpg') }}" alt="Wilma Hover">
                         <h3>Wilma Hover</h3>
-                        <p class="role">Example Inc. · Creator</p>
-                        <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</p>
+                        <p class="role">Homeowner · Sofia</p>
+                        <p>They renovated our whole flat on time and on budget. The fixed-price plan meant no surprises, and the finish is beautiful.</p>
                     </article>
                     <article class="review">
-                        <img src="{{ template_asset('img/renovation/review-2.jpg') }}" alt="">
+                        <img src="{{ template_asset('img/renovation/review-2.jpg') }}" alt="Hattie Nelson">
                         <h3>Hattie Nelson</h3>
-                        <p class="role">Example Inc. · Game Designer</p>
-                        <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</p>
+                        <p class="role">Homeowner · Plovdiv</p>
+                        <p>From the first consultation to the final clean-up the team was professional and tidy. We finally love our kitchen.</p>
                     </article>
                     <article class="review">
-                        <img src="{{ template_asset('img/renovation/review-3.jpg') }}" alt="">
+                        <img src="{{ template_asset('img/renovation/review-3.jpg') }}" alt="John Doe">
                         <h3>John Doe</h3>
-                        <p class="role">Example Inc. · Social Media Ninja</p>
-                        <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</p>
+                        <p class="role">Homeowner · Varna</p>
+                        <p>Paying phase by phase gave us real peace of mind. Every stage was explained clearly before any work began.</p>
                     </article>
                     <article class="review">
-                        <img src="{{ template_asset('img/renovation/review-4.jpg') }}" alt="">
+                        <img src="{{ template_asset('img/renovation/review-4.jpg') }}" alt="Mark Brown">
                         <h3>Mark Brown</h3>
-                        <p class="role">Example Inc. · Social Media Ninja</p>
-                        <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</p>
+                        <p class="role">Homeowner · Burgas</p>
+                        <p>Great materials, skilled tradespeople and a five-year guarantee. I would recommend them to anyone renovating.</p>
                     </article>
                 </div>
             </div>
@@ -113,14 +113,14 @@
         <section class="why" id="why">
             <div class="wrap">
                 <h2>Why choose us?</h2>
-                <p class="lede">Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
+                <p class="lede">A fixed price, a clear plan and a five-year guarantee on every project. Here is why homeowners trust us with their renovations.</p>
                 <div class="reasons">
                     <article>
                         <h3>Price is fixed</h3>
                         <p>Works price is fixed. We plan out the works and the costs the day of the consultation.</p>
                     </article>
                     <article>
-                        <h3>Design projet</h3>
+                        <h3>Design project</h3>
                         <p>We can realize your own design project, or use the services of our designers.</p>
                     </article>
                     <article>
@@ -179,7 +179,7 @@
                     </div>
                     <h2 class="timeline__item timeline__item--year"></h2>
                     <div class="timeline__item">
-                        <h3 class="timeline__title">Сost calculation</h3>
+                        <h3 class="timeline__title">Cost calculation</h3>
                         <p class="timeline__description">We'll generate a bill and a Job pack and will send it to you for the approval.</p>
                     </div>
                     <h2 class="timeline__item timeline__item--year"></h2>
@@ -208,7 +208,7 @@
                     <p>Yes! You can find out more about our licensing and requisitions in the "License" section of the website.</p>
                 </details>
                 <details>
-                    <summary>Do you have license and requistitions ?</summary>
+                    <summary>Do you have a license and requisitions?</summary>
                     <p>Yes! You can find out more about our licensing and requisitions in the "License" section of the website.</p>
                 </details>
                 <details>
